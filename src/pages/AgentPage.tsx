@@ -889,35 +889,22 @@ export function AgentPage() {
       </AnimatePresence>
 
       {/* ─── AI Builder Modal ─── */}
-      <AnimatePresence>
-        {aiModalOpen && (
-          <motion.div
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            exit={{ opacity: 0 }}
-            className="fixed inset-0 z-50 flex items-center justify-center"
-          >
-            <div className="absolute inset-0 bg-black/60 backdrop-blur-sm" onClick={() => setAiModalOpen(false)} />
-            <motion.div
-              initial={{ opacity: 0, scale: 0.95, y: 10 }}
-              animate={{ opacity: 1, scale: 1, y: 0 }}
-              exit={{ opacity: 0, scale: 0.95, y: 10 }}
-              transition={{ type: 'spring', stiffness: 400, damping: 30 }}
-              className="relative w-[400px] h-[560px] flex flex-col bg-bg-secondary border border-border-default rounded-[20px] shadow-2xl overflow-hidden"
-            >
-              <AIBuilder
-                title="AI Agent Builder"
-                placeholder="Décris l'agent que tu veux créer..."
-                suggestions={AGENT_SUGGESTIONS}
-                messages={aiMessages}
-                isThinking={aiThinking}
-                onSend={handleAgentAISend}
-                onClose={() => setAiModalOpen(false)}
-              />
-            </motion.div>
-          </motion.div>
-        )}
-      </AnimatePresence>
+      <Modal
+        open={aiModalOpen}
+        onClose={() => setAiModalOpen(false)}
+        contentClassName="w-full max-w-md h-[560px] flex flex-col"
+      >
+        <AIBuilder
+          title="AI Agent Builder"
+          placeholder="Décris l'agent que tu veux créer..."
+          suggestions={AGENT_SUGGESTIONS}
+          messages={aiMessages}
+          isThinking={aiThinking}
+          onSend={handleAgentAISend}
+          onClose={() => setAiModalOpen(false)}
+          className="!w-full !border-l-0"
+        />
+      </Modal>
 
       {/* ─── Create Agent Modal ─── */}
       <Modal open={showCreateModal} onClose={() => setShowCreateModal(false)} title="Deploy New Agent">

@@ -7,9 +7,10 @@ interface ModalProps {
   onClose: () => void
   title?: string
   children: ReactNode
+  contentClassName?: string
 }
 
-export function Modal({ open, onClose, title, children }: ModalProps) {
+export function Modal({ open, onClose, title, children, contentClassName }: ModalProps) {
   return (
     <AnimatePresence>
       {open && (
@@ -25,7 +26,7 @@ export function Modal({ open, onClose, title, children }: ModalProps) {
             animate={{ opacity: 1, scale: 1, y: 0 }}
             exit={{ opacity: 0, scale: 0.95, y: 10 }}
             transition={{ type: 'spring', stiffness: 400, damping: 30 }}
-            className="relative bg-bg-secondary border border-border-default rounded-[var(--radius-xl)] p-6 w-full max-w-md shadow-2xl"
+            className={`relative bg-bg-secondary border border-border-default rounded-[var(--radius-xl)] shadow-2xl overflow-hidden ${contentClassName ?? 'p-6 w-full max-w-md'}`}
           >
             {title && (
               <div className="flex items-center justify-between mb-4">

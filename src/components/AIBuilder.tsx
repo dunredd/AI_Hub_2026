@@ -16,6 +16,7 @@ interface AIBuilderProps {
   isThinking: boolean
   onSend: (message: string) => void
   onClose: () => void
+  className?: string
 }
 
 function TypingDots() {
@@ -41,6 +42,7 @@ export function AIBuilder({
   isThinking,
   onSend,
   onClose,
+  className = '',
 }: AIBuilderProps) {
   const [input, setInput] = useState('')
   const messagesEndRef = useRef<HTMLDivElement>(null)
@@ -70,7 +72,7 @@ export function AIBuilder({
       animate={{ x: 0, opacity: 1 }}
       exit={{ x: 320, opacity: 0 }}
       transition={{ type: 'spring', stiffness: 380, damping: 32 }}
-      className="w-[320px] shrink-0 bg-bg-secondary border-l border-border-default flex flex-col h-full"
+      className={`w-[320px] shrink-0 bg-bg-secondary border-l border-border-default flex flex-col h-full ${className}`}
     >
       {/* Header */}
       <div className="flex items-center justify-between px-4 py-3 border-b border-border-subtle">
