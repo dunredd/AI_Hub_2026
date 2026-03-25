@@ -15,9 +15,11 @@ import {
   Palette,
   Save,
 } from 'lucide-react'
+import { useAppStore } from '../store/app'
 
 export function SettingsPage() {
   const [localMode, setLocalMode] = useState(false)
+  const { theme, setTheme } = useAppStore()
   const [notifications, setNotifications] = useState(true)
   const [autoSave, setAutoSave] = useState(true)
   const [defaultTemp, setDefaultTemp] = useState(0.7)
@@ -135,13 +137,19 @@ export function SettingsPage() {
               <h3 className="text-sm font-medium text-text-primary">Appearance</h3>
             </div>
             <div className="flex gap-3">
-              <button className="flex-1 p-4 rounded-[var(--radius-md)] border-2 border-accent-primary bg-accent-subtle flex flex-col items-center gap-2 cursor-pointer">
+              <button
+                onClick={() => setTheme('dark')}
+                className={`flex-1 p-4 rounded-[var(--radius-md)] border-2 flex flex-col items-center gap-2 cursor-pointer transition-all ${theme === 'dark' ? 'border-accent-primary bg-accent-subtle' : 'border-border-default bg-bg-elevated hover:border-accent-primary'}`}
+              >
                 <div className="w-8 h-8 rounded-[var(--radius-sm)] bg-[#0a0a0f] border border-[#2a2a38]" />
-                <span className="text-xs font-medium text-text-accent">Dark</span>
+                <span className={`text-xs font-medium ${theme === 'dark' ? 'text-text-accent' : 'text-text-secondary'}`}>Dark</span>
               </button>
-              <button className="flex-1 p-4 rounded-[var(--radius-md)] border border-border-default bg-bg-elevated flex flex-col items-center gap-2 cursor-pointer opacity-50">
-                <div className="w-8 h-8 rounded-[var(--radius-sm)] bg-white border border-gray-200" />
-                <span className="text-xs font-medium text-text-tertiary">Light (soon)</span>
+              <button
+                onClick={() => setTheme('light')}
+                className={`flex-1 p-4 rounded-[var(--radius-md)] border-2 flex flex-col items-center gap-2 cursor-pointer transition-all ${theme === 'light' ? 'border-accent-primary bg-accent-subtle' : 'border-border-default bg-bg-elevated hover:border-accent-primary'}`}
+              >
+                <div className="w-8 h-8 rounded-[var(--radius-sm)] bg-[#f0f0f8] border border-[#d4d4e8]" />
+                <span className={`text-xs font-medium ${theme === 'light' ? 'text-text-accent' : 'text-text-secondary'}`}>Light</span>
               </button>
             </div>
           </Card>

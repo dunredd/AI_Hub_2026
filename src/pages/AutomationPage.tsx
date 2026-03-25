@@ -122,8 +122,8 @@ const AUTOMATIONS_DATA: AutomationDef[] = [
     edges: [
       { id: 'e1-2', source: 'n1', target: 'n2', type: 'smoothstep', animated: true, style: { stroke: '#6366f1', strokeWidth: 2 } },
       { id: 'e2-3', source: 'n2', target: 'n3', type: 'smoothstep', animated: true, style: { stroke: '#6366f1', strokeWidth: 2 } },
-      { id: 'e3-4', source: 'n3', target: 'n4', type: 'smoothstep', animated: true, label: 'Urgent', labelStyle: { fill: '#ef4444', fontWeight: 600, fontSize: 11 }, labelBgStyle: { fill: '#12121a', fillOpacity: 0.9 }, style: { stroke: '#ef4444', strokeWidth: 2 } },
-      { id: 'e3-5', source: 'n3', target: 'n5', type: 'smoothstep', animated: true, label: 'Normal', labelStyle: { fill: '#22c55e', fontWeight: 600, fontSize: 11 }, labelBgStyle: { fill: '#12121a', fillOpacity: 0.9 }, style: { stroke: '#22c55e', strokeWidth: 2 } },
+      { id: 'e3-4', source: 'n3', target: 'n4', type: 'smoothstep', animated: true, label: 'Urgent', labelStyle: { fill: '#ef4444', fontWeight: 600, fontSize: 11 }, labelBgStyle: { fill: 'var(--color-bg-secondary)', fillOpacity: 0.9 }, style: { stroke: '#ef4444', strokeWidth: 2 } },
+      { id: 'e3-5', source: 'n3', target: 'n5', type: 'smoothstep', animated: true, label: 'Normal', labelStyle: { fill: '#22c55e', fontWeight: 600, fontSize: 11 }, labelBgStyle: { fill: 'var(--color-bg-secondary)', fillOpacity: 0.9 }, style: { stroke: '#22c55e', strokeWidth: 2 } },
       { id: 'e4-7', source: 'n4', target: 'n7', type: 'smoothstep', animated: true, style: { stroke: '#6366f1', strokeWidth: 2 } },
       { id: 'e5-6', source: 'n5', target: 'n6', type: 'smoothstep', animated: true, style: { stroke: '#6366f1', strokeWidth: 2 } },
       { id: 'e6-7', source: 'n6', target: 'n7', type: 'smoothstep', animated: true, style: { stroke: '#6366f1', strokeWidth: 2 } },
@@ -147,8 +147,8 @@ const AUTOMATIONS_DATA: AutomationDef[] = [
       { id: 'e1-2', source: 'n1', target: 'n2', type: 'smoothstep', animated: true, style: { stroke: '#6366f1', strokeWidth: 2 } },
       { id: 'e2-3', source: 'n2', target: 'n3', type: 'smoothstep', animated: true, style: { stroke: '#6366f1', strokeWidth: 2 } },
       { id: 'e3-4', source: 'n3', target: 'n4', type: 'smoothstep', animated: true, style: { stroke: '#6366f1', strokeWidth: 2 } },
-      { id: 'e4-5', source: 'n4', target: 'n5', type: 'smoothstep', animated: true, label: 'Hot', labelStyle: { fill: '#22c55e', fontWeight: 600, fontSize: 11 }, labelBgStyle: { fill: '#12121a', fillOpacity: 0.9 }, style: { stroke: '#22c55e', strokeWidth: 2 } },
-      { id: 'e4-6', source: 'n4', target: 'n6', type: 'smoothstep', animated: true, label: 'Cold', labelStyle: { fill: '#f59e0b', fontWeight: 600, fontSize: 11 }, labelBgStyle: { fill: '#12121a', fillOpacity: 0.9 }, style: { stroke: '#f59e0b', strokeWidth: 2 } },
+      { id: 'e4-5', source: 'n4', target: 'n5', type: 'smoothstep', animated: true, label: 'Hot', labelStyle: { fill: '#22c55e', fontWeight: 600, fontSize: 11 }, labelBgStyle: { fill: 'var(--color-bg-secondary)', fillOpacity: 0.9 }, style: { stroke: '#22c55e', strokeWidth: 2 } },
+      { id: 'e4-6', source: 'n4', target: 'n6', type: 'smoothstep', animated: true, label: 'Cold', labelStyle: { fill: '#f59e0b', fontWeight: 600, fontSize: 11 }, labelBgStyle: { fill: 'var(--color-bg-secondary)', fillOpacity: 0.9 }, style: { stroke: '#f59e0b', strokeWidth: 2 } },
       { id: 'e5-7', source: 'n5', target: 'n7', type: 'smoothstep', animated: true, style: { stroke: '#6366f1', strokeWidth: 2 } },
       { id: 'e6-7', source: 'n6', target: 'n7', type: 'smoothstep', animated: true, style: { stroke: '#6366f1', strokeWidth: 2 } },
     ],
@@ -169,8 +169,8 @@ const AUTOMATIONS_DATA: AutomationDef[] = [
     edges: [
       { id: 'e1-2', source: 'n1', target: 'n2', type: 'smoothstep', animated: true, style: { stroke: '#6366f1', strokeWidth: 2 } },
       { id: 'e2-3', source: 'n2', target: 'n3', type: 'smoothstep', animated: true, style: { stroke: '#6366f1', strokeWidth: 2 } },
-      { id: 'e3-4', source: 'n3', target: 'n4', type: 'smoothstep', animated: true, label: 'Safe', labelStyle: { fill: '#22c55e', fontWeight: 600, fontSize: 11 }, labelBgStyle: { fill: '#12121a', fillOpacity: 0.9 }, style: { stroke: '#22c55e', strokeWidth: 2 } },
-      { id: 'e3-5', source: 'n3', target: 'n5', type: 'smoothstep', animated: true, label: 'Flagged', labelStyle: { fill: '#ef4444', fontWeight: 600, fontSize: 11 }, labelBgStyle: { fill: '#12121a', fillOpacity: 0.9 }, style: { stroke: '#ef4444', strokeWidth: 2 } },
+      { id: 'e3-4', source: 'n3', target: 'n4', type: 'smoothstep', animated: true, label: 'Safe', labelStyle: { fill: '#22c55e', fontWeight: 600, fontSize: 11 }, labelBgStyle: { fill: 'var(--color-bg-secondary)', fillOpacity: 0.9 }, style: { stroke: '#22c55e', strokeWidth: 2 } },
+      { id: 'e3-5', source: 'n3', target: 'n5', type: 'smoothstep', animated: true, label: 'Flagged', labelStyle: { fill: '#ef4444', fontWeight: 600, fontSize: 11 }, labelBgStyle: { fill: 'var(--color-bg-secondary)', fillOpacity: 0.9 }, style: { stroke: '#ef4444', strokeWidth: 2 } },
       { id: 'e4-6', source: 'n4', target: 'n6', type: 'smoothstep', animated: true, style: { stroke: '#6366f1', strokeWidth: 2 } },
       { id: 'e5-6', source: 'n5', target: 'n6', type: 'smoothstep', animated: true, style: { stroke: '#6366f1', strokeWidth: 2 } },
     ],
@@ -460,7 +460,7 @@ function makeNode(id: string, x: number, y: number, category: NodeCategory, labe
 function makeEdge(id: string, source: string, target: string, label?: string, color = '#6366f1'): Edge {
   return {
     id, source, target, type: 'smoothstep', animated: true,
-    ...(label ? { label, labelStyle: { fill: color, fontWeight: 600, fontSize: 11 }, labelBgStyle: { fill: '#12121a', fillOpacity: 0.9 } } : {}),
+    ...(label ? { label, labelStyle: { fill: color, fontWeight: 600, fontSize: 11 }, labelBgStyle: { fill: 'var(--color-bg-secondary)', fillOpacity: 0.9 } } : {}),
     style: { stroke: color, strokeWidth: 2 },
   }
 }
@@ -1084,9 +1084,9 @@ export function AutomationPage() {
               animated: true,
               style: { stroke: '#6366f1', strokeWidth: 2 },
             }}
-            style={{ background: '#0a0a0f' }}
+            style={{ background: 'var(--color-bg-primary)' }}
           >
-            <Background color="#2a2a38" gap={20} size={1} />
+            <Background color="var(--color-border-default)" gap={20} size={1} />
             <Controls showInteractive={false} />
           </ReactFlow>
 

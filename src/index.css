@@ -1,7 +1,41 @@
 @import "tailwindcss";
 
-/* ── Design Tokens ── */
+/* ── Design Tokens (light mode defaults) ── */
 @theme {
+  --color-bg-primary: #f0f0f8;
+  --color-bg-secondary: #ffffff;
+  --color-bg-tertiary: #f5f5fc;
+  --color-bg-elevated: #ebebf5;
+  --color-bg-hover: #e0e0ee;
+
+  --color-border-default: #d4d4e8;
+  --color-border-subtle: #e8e8f4;
+  --color-border-accent: #6366f1;
+
+  --color-text-primary: #1a1a2e;
+  --color-text-secondary: #5c5c80;
+  --color-text-tertiary: #9090b0;
+  --color-text-accent: #6366f1;
+
+  --color-accent-primary: #6366f1;
+  --color-accent-hover: #5456e0;
+  --color-accent-subtle: rgba(99, 102, 241, 0.10);
+
+  --color-success: #22c55e;
+  --color-warning: #f59e0b;
+  --color-error: #ef4444;
+  --color-info: #3b82f6;
+
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 20px;
+}
+
+/* ── Dark mode overrides ── */
+.dark {
   --color-bg-primary: #0a0a0f;
   --color-bg-secondary: #12121a;
   --color-bg-tertiary: #1a1a25;
@@ -20,18 +54,6 @@
   --color-accent-primary: #6366f1;
   --color-accent-hover: #7577f5;
   --color-accent-subtle: rgba(99, 102, 241, 0.15);
-
-  --color-success: #22c55e;
-  --color-warning: #f59e0b;
-  --color-error: #ef4444;
-  --color-info: #3b82f6;
-
-  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
-
-  --radius-sm: 6px;
-  --radius-md: 10px;
-  --radius-lg: 14px;
-  --radius-xl: 20px;
 }
 
 /* ── Base ── */

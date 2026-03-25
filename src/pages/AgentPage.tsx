@@ -708,7 +708,7 @@ export function AgentPage() {
                 </div>
                 <div
                   ref={consoleRef}
-                  className="flex-1 bg-[#08080d] border border-border-subtle rounded-[var(--radius-lg)] p-4 overflow-y-auto font-mono text-xs leading-relaxed min-h-0"
+                  className="flex-1 bg-bg-primary border border-border-subtle rounded-[var(--radius-lg)] p-4 overflow-y-auto font-mono text-xs leading-relaxed min-h-0"
                 >
                   <AnimatePresence initial={false}>
                     {selectedAgent.logs.map(log => (
